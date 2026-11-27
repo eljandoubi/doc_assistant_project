@@ -105,7 +105,7 @@ def main():
             result = assistant.process_message(user_input)
 
             if result["success"]:
-                print("\n🤖 Assistant:", end=" ")
+                print("\nAssistant:", end=" ")
 
                 if result.get("response"):
                     print(result["response"])

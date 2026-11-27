@@ -1,6 +1,5 @@
 """
-Tool definitions for the agent using @tool decorator
-Think of these as the agent's Swiss Army knife 🔧 - each tool has a specific purpose!
+Tool definitions for the agent using the @tool decorator. Each tool has one purpose.
 """
 
 import json
@@ -144,10 +143,10 @@ def create_document_search_tool(retriever, logger: ToolLogger):
             amount: Single amount value for comparisons (used with 'over', 'under', 'exact', 'approximate')
 
         Examples:
-            - "Find documents over $50,000" → comparison='over', amount=50000
-            - "Show invoices under $10,000" → search_type='type', doc_type='invoice', comparison='under', amount=10000
-            - "Documents between $20,000 and $80,000" → min_amount=20000, max_amount=80000
-            - "Contracts around $100,000" → comparison='approximate', amount=100000
+            - "Find documents over $50,000" -> comparison='over', amount=50000
+            - "Show invoices under $10,000" -> search_type='type', doc_type='invoice', comparison='under', amount=10000
+            - "Documents between $20,000 and $80,000" -> min_amount=20000, max_amount=80000
+            - "Contracts around $100,000" -> comparison='approximate', amount=100000
 
         Returns:
             Formatted search results with document details

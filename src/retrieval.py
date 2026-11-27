@@ -361,11 +361,11 @@ class SimulatedRetriever:
         Flexible amount-based retrieval that understands natural language queries.
 
         Examples:
-        - "over $50,000" → comparison_type="greater", amount=50000
-        - "under $10,000" → comparison_type="less", amount=10000
-        - "between $20,000 and $80,000" → min_amount=20000, max_amount=80000
-        - "around $25,000" → comparison_type="approximate", amount=25000
-        - "exactly $100,000" → comparison_type="exact", amount=100000
+        - "over $50,000" -> comparison_type="greater", amount=50000
+        - "under $10,000" -> comparison_type="less", amount=10000
+        - "between $20,000 and $80,000" -> min_amount=20000, max_amount=80000
+        - "around $25,000" -> comparison_type="approximate", amount=25000
+        - "exactly $100,000" -> comparison_type="exact", amount=100000
         """
         # If specific comparison type is provided, use it
         if comparison_type:
