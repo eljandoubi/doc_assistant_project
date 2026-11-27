@@ -1,33 +1,33 @@
 
-# 📄 DocDacity – Intelligent Document Assistant
+# DocDacity: Intelligent Document Assistant
 
 DocDacity is a multi-agent AI assistant built with **LangChain** and **LangGraph** that can analyze, summarize, and perform calculations on structured documents such as invoices, contracts, and claims.
 
 ---
 
-## 🚀 Features
+## Features
 
-- **🔍 Question Answering (Q&A)**  
+- **Question Answering (Q&A)**  
   Ask questions about documents and get precise answers with source references.
 
-- **📝 Summarization**  
+- **Summarization**  
   Generate structured summaries of documents (financial or healthcare).
 
-- **🧮 Calculation Engine**  
+- **Calculation Engine**  
   Perform computations on document data using a tool-based approach (all calculations are tool-executed).
 
-- **🧠 Multi-Agent Architecture**  
+- **Multi-Agent Architecture**  
   Intelligent routing between specialized agents:
   - Q&A Agent  
   - Summarization Agent  
   - Calculation Agent  
 
-- **💾 Persistent Memory**  
+- **Persistent Memory**  
   Maintains conversation context across interactions using LangGraph state and checkpointer.
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 The assistant is powered by a **LangGraph workflow**:
 
@@ -51,7 +51,7 @@ Workflow steps:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 
@@ -74,7 +74,7 @@ doc_assistant_project/
 
 ---
 
-## ⚙️ Requirements
+## Requirements
 
 - Python **3.9+**
 - OpenAI API key
@@ -82,7 +82,7 @@ doc_assistant_project/
 
 ---
 
-## 📦 Installation (using `uv`)
+## Installation (using `uv`)
 
 ### 1. Install uv
 
@@ -114,7 +114,7 @@ This will automatically:
 
 ---
 
-## 🔑 Environment Setup
+## Environment Setup
 
 Create your environment file:
 
@@ -130,7 +130,7 @@ OPENAI_API_KEY=your_api_key_here
 
 ---
 
-## ▶️ Running the Assistant
+## ▶Running the Assistant
 
 Start the application with:
 
@@ -140,7 +140,7 @@ uv run main.py
 
 ---
 
-## 💬 Example Queries
+## Example Queries
 
 You can interact with the assistant using natural language:
 
@@ -152,23 +152,23 @@ You can interact with the assistant using natural language:
 
 ---
 
-## 🧰 Tools System
+## Tools System
 
 The assistant uses four core tools:
 
-### 🔍 Document Search Tool
+### Document Search Tool
 
 Finds relevant documents using keyword, type, or amount filters.
 
-### 📄 Document Reader Tool
+### Document Reader Tool
 
 Retrieves full content of a specific document by ID.
 
-### 🧮 Calculator Tool
+### Calculator Tool
 
 Performs **all mathematical operations** safely using validated expressions.
 
-### 📊 Statistics Tool
+### Statistics Tool
 
 Provides aggregate insights across the document collection.
 
@@ -180,7 +180,7 @@ All tool usage is:
 
 ---
 
-## 🧠 Key Design Principles
+## Key Design Principles
 
 ### 1. Multi-Agent Routing
 
@@ -227,7 +227,7 @@ LangGraph checkpointer enables:
 
 ---
 
-## 🧪 Development
+## Development
 
 Run the project in development mode:
 
@@ -250,7 +250,7 @@ Sessions are stored in:
 ---
 
 
-## 📌 Future Improvements
+## Future Improvements
 
 * Replace `eval()` with a safe math parser (`ast` or `sympy`)
 * Improve document retrieval ranking using embeddings
